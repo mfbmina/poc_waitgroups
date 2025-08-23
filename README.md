@@ -1,2 +1,3 @@
 # poc_waitgroups
-PoC desmonstrating how WaitGroups
+PoC desmonstrating how WaitGroups work
+
